@@ -47,5 +47,5 @@ If you are in loop convertion mode, this command will change any loop containing
 
 #Note adaptive_chunk-size if not defined and therefore the compiler will bring an error unless it is defined as an empty structure
 ```
-namespace hpx { namespace parallel { struct adaptive_chunk-size {};}}
+namespace hpx { namespace parallel { struct adaptive_chunk_size {};}}
 ```
