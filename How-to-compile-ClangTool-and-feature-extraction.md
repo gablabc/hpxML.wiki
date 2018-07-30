@@ -35,15 +35,23 @@ echo 'add_subdirectory(loop-convert)' >> ../tools/extra/CMakeLists.txt
 cmake ..
 make loop-convert
 ```
+The executable can be used in two ways
 
-Now that the loop-convert has been built, it is important to note that currently some sections must be commented in or out depending on if you want to do feature extraction for data generation or to convert a loop you want to optimize.
+*Data Generation Mode*
+In this mode, the executable will print features in the console  which is usefull to make a dataset. To print out features, the boolean parameter -P must be put to TRUE.
 
-the executable is called using
 ```
-path/to/cfe-6.0.0.src/build/bin/loop-convert main.cpp -- -Iinclude path/to/hpx path/to/Boost
+path/to/cfe-6.0.0.src/build/bin/loop-convert main.cpp -P=TRUE -- -Iinclude path/to/hpx path/to/Boost
 ```
-If you are data generation mode this command will output the static features
-If you are in loop convertion mode, this command will change any loop containing the policy `adaptive_chunk_size`
+This will output the static features
+
+*Loop Conversion Mode*
+In this mode, the executable will convert the smart executor policies into functions inside of the for HPX each-loop.
+To convert a loop, the parameter -C must be set to TRUE.
+
+```
+path/to/cfe-6.0.0.src/build/bin/loop-convert main.cpp -C=TRUE -- -Iinclude path/to/hpx path/to/Boost
+```
 
 #Note adaptive_chunk-size if not defined and therefore the compiler will bring an error unless it is defined as an empty structure
 ```
