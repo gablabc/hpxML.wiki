@@ -38,6 +38,7 @@ make loop-convert
 The executable can be used in two ways
 
 ***Data Generation Mode***
+
 In this mode, the executable will print features in the console  which is usefull to make a dataset. To print out features, the boolean parameter -P must be put to TRUE.
 
 ```
@@ -46,6 +47,7 @@ path/to/cfe-6.0.0.src/build/bin/loop-convert main.cpp -P=TRUE -- -Iinclude path/
 This will output the static features
 
 ***Loop Conversion Mode***
+
 In this mode, the executable will convert the smart executor policies into functions inside of the for HPX each-loop.
 To convert a loop, the parameter -C must be set to TRUE.
 
