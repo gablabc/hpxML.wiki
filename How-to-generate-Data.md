@@ -21,6 +21,7 @@ void Name(int iterations,std::vector<double> chunk_candidates) {
 }
 ```
 ***Dynamic Feature Extraction and execution time measurement***
+
 To extract the dynamic features of the loops the file main.cpp must be compiled. This main.cpp file will run the functions located in the algorithms/dynamic_and_execution_times folder. The files are named Loop_Level_N.cpp where N is the deepest loop level of the algorithm implemented. To implement a new algorithm you must add the following template to the right .h file
 ```
 void Name(int iterations,std::vector<double> chunk_candidates) {
