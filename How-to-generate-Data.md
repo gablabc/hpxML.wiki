@@ -2,6 +2,7 @@
 Generating data consist of running hpx for_each loops and evaluating the execution times for many candidates. Currently the only parameter supported is chunk size. 
 
 ***Static feature extraction***
+
 To extract static features, the ClangTool LoopConvert is used on the files located at algorithms/static/
 The files are named Loop_Level_N.cpp where N is the deepest loop level of the algorithm implemented. To implement a new algorithm you must add the following template to the right .cpp file
 
