@@ -31,6 +31,8 @@ print | Boolean to print the error and the weights during learning
 void predict(MatrixXf X, int* predictions)
 ```
 This function gets the predictions on the test set X and stores them in predictions.
+
+
 Argument | Description
 ------------ | -------------
 X | Features of the data set. (Number_of_experiments,number_of_features)
