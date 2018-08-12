@@ -53,7 +53,7 @@ time_threshold | If the time difference is bigger than this value, an error is c
 
 
 ```cpp
-float retrieving_weights_multi_classes,into_text_file(float* averages,float* var,std::ofstream& myFile)
+float retrieving_weights_multi_classes_into_text_file(float* averages,float* var,std::ofstream& myFile)
 ```
 This function prints the averages,variances and weigths into the given text file
 
